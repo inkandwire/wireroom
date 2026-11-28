@@ -24,7 +24,7 @@ Non-interactive runs cannot trust the tool without `--trust-all-tools` (which al
 ## Try it
 
 - Live app: https://inkandwire.github.io/wireroom/
-- Demo video: {VIDEO_URL}
+- Demo video: https://youtu.be/Lr18hWhc_QA
 - Run it yourself: `npm install`, then `npm test` (261 tests), `npm run build`, and open `dist/index.html` through any static server. It is fully static (Vite, base `./`), makes no network calls and needs no account or key. The `fetch` MCP server is a Kiro dev tool only; the app never uses it.
 
 ## Kiro in this repo
